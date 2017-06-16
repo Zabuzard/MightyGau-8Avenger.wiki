@@ -1,9 +1,10 @@
-![Banner]( http://i.imgur.com/vQxqMRk.jpg?1)
+[![Trailer]( http://i.imgur.com/wkqMCDi.jpg)](https://www.youtube.com/watch?v=jfRvJrfC_Gw)
 
 # Getting started
-Pack the folders as **pbo-file** and start them with ArmA.
+Either build the mod yourself or use one of our **release candidates**. Make sure all addons you want to use are located in the **addons**-folder.
 
-Showcase: [Youtube Video](https://youtu.be/AD1GlElqo74)
+# Building yourself
+Pack the folders as **pbo-file** and start them with ArmA.
 
 # Troubleshooting
 Contact us at [our website](https://forums.bistudio.com/topic/178360-mighty-gau-8a-avenger/).
