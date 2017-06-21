@@ -7,4 +7,4 @@ Either build the mod yourself or use one of our **release candidates**. Make sur
 Pack the folders as **pbo-file** and start them with ArmA.
 
 # Troubleshooting
-Contact us at [our website](https://forums.bistudio.com/topic/178360-mighty-gau-8a-avenger/).
+Contact us at [our website](https://forums.bistudio.com/forums/topic/205808-the-mighty-gau-8-avenger-2017/).
